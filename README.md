@@ -1,2 +1,0 @@
-# .github
-We're Ideademic!
